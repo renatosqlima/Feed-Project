@@ -12,6 +12,7 @@ export function Comment({ content, onDeleteComment }) {
   function handleDeleteComment() {
     onDeleteComment(content);
   }
+  
 
   function handleLikeComment(){
     setLikeCount((state) => {
